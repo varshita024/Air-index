@@ -1,0 +1,6 @@
+disease,record_count,mean_aqi,median_aqi,min_aqi,max_aqi,total_accidents,mean_accidents
+Ischaemic heart disease,282,426.11,420.0,401.0,500.0,2712,9.62
+Chronic obstructive pulmonary disease (COPD),2811,335.76,330.0,301.0,400.0,17095,6.08
+Bronchitis,3086,240.71,237.0,201.0,300.0,7740,2.51
+Asthma,3050,139.59,134.0,101.0,200.0,1641,0.54
+No Disease,6003,56.25,51.0,10.0,100.0,62,0.01

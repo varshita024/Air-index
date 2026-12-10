@@ -1,0 +1,8 @@
+air_quality_status,Asthma,Bronchitis,Chronic obstructive pulmonary disease (COPD),Ischaemic heart disease,No Disease,All
+Good,0,0,0,0,3000,3000
+Moderate,3050,0,0,0,0,3050
+Poor,0,3086,0,0,0,3086
+Satisfactory,0,0,0,0,3003,3003
+Severe,0,0,0,282,0,282
+Very Poor,0,0,2811,0,0,2811
+All,3050,3086,2811,282,6003,15232

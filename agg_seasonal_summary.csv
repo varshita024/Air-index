@@ -1,0 +1,5 @@
+season,record_count,mean_aqi,total_accidents,mean_accidents,disease_case_days
+Winter,4969,226.2,15952,3.21,4102
+Post-Monsoon,3161,211.18,9286,2.94,2386
+Summer,3335,145.72,2962,0.89,2001
+Monsoon,3767,77.72,1050,0.28,740

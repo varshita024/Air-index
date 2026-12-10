@@ -1,0 +1,18 @@
+reason,Monsoon,Post-Monsoon,Summer,Winter,All
+Brick kiln smoke,0,155,93,351,599
+Dust haze,27,0,105,0,132
+Dust storm,35,0,107,0,142
+Firecracker smoke,0,133,0,0,133
+Fog,0,168,0,627,795
+Forest fire smoke,0,0,56,34,90
+Garbage and biomass burning smoke,0,271,0,577,848
+Haze,196,325,460,446,1427
+Industrial smoke and fumes,0,1,1,1,3
+Jhum (slash-and-burn) smoke,0,0,2,5,7
+No Accident,3362,1255,2175,1786,8578
+Photochemical smog,23,15,86,16,140
+Road and construction dust,72,99,155,59,385
+Smog,0,218,0,926,1144
+Stubble burning smoke,0,444,0,0,444
+Vehicle exhaust haze,52,77,95,141,365
+All,3767,3161,3335,4969,15232
